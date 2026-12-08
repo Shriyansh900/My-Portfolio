@@ -284,17 +284,17 @@ export const testimonials = [
 // Timeline data for the About section
 export const timeline = [
   {
-    year: 'February-2025 - October-2025',
-    role: 'Full Stack [MERN] Developer (Intern)',
-    company: 'Eskills Web, Indore',
+    year: 'January-2025 - January-2026',
+    role: 'Full Stack Developer',
+    company: 'Aimfortech Solutions, Indore',
     description: `
-During my training and internship at eSkill Web, Indore, I worked as a Web Developer where I gained hands-on experience with the MERN stack. I contributed to building responsive web applications using React, Node.js, Express, and MongoDB, developed reusable components, integrated APIs, and fixed bugs to improve performance and user experience while collaborating closely with the development team.
+Working as a Full Stack Developer at Aim Fortech Solution, building modern and responsive web applications using the MERN stack (MongoDB, Express.js, React.js, and Node.js). Responsible for developing reusable UI components, building RESTful APIs, implementing backend functionality, managing databases, integrating frontend and backend systems, and optimizing application performance to deliver scalable and user-friendly solutions.
 `,
   },
   {
     year: 'January-2026 - Present',
     role: 'Full Stack Developer (Next.js & TypeScript)',
-    company: 'Dollop Infotech Pvt Ltd',
+    company: 'Dollop Infotech Pvt Ltd, Indore',
     description: `
 Currently working at Dollop Infotech Pvt Ltd as a Full Stack Developer, primarily focusing on Next.js, React.js, and TypeScript. I develop scalable and high-performance web applications using modern frontend architecture. My responsibilities include building reusable UI components, implementing server-side rendering (SSR) and API routes in Next.js, handling state management, integrating REST APIs, and improving performance and SEO. I also collaborate with backend teams to ensure seamless integration and efficient data flow.
 `,
@@ -343,13 +343,5 @@ export const aboutMe = {
   location: 'Indore (MP) , India',
   email: 'sozarkar7@gmail.com',
   linkedin: 'shriyansh-ozarkar',
-  bio: `Hi, I'm Shriyansh Ozarkar — a full-stack developer from Indore, India, who loves turning ideas into real, working digital experiences. I work with the MERN stack — that's MongoDB for managing data, Express.js and Node.js for building the backend logic, and React.js for creating smooth, interactive user interfaces. I also have a solid grip on C and C++, which gave me my start in coding and taught me how to think logically and solve problems from the ground up.
-
-My background in electrical engineering taught me how to approach challenges with a practical mindset, and I've carried that into my work as a developer. Whether I'm building a responsive website or a mobile app, I focus on writing clean code, creating intuitive designs, and always learning something new along the way. For me, tech isn't just a career — it's a passion that keeps me curious and constantly pushing to improve.`,
-  funFacts: [
-    'Contributed to multiple open source projects',
-    'Organized local web development meetups',
-    'Enjoy landscape photography',
-    'Avid rock climber on weekends',
-  ],
+  bio: `I'm a passionate Full Stack Developer specializing in React.js, Next.js, TypeScript, and the MERN stack. I build modern, scalable, and high-performance web applications with a focus on clean code, intuitive user experiences, and solving real-world problems. Always exploring emerging technologies, especially AI and LLMs, to turn innovative ideas into impactful digital solutions.`,
 };
