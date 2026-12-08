@@ -2,6 +2,7 @@ import { motion } from 'framer-motion'
 import { useInView } from 'react-intersection-observer'
 import { FiMapPin, FiMail, FiUser, FiCalendar, FiLinkedin } from 'react-icons/fi'
 import { aboutMe, education, timeline } from '../data'
+import MyPic from "../assets/passPic.png"
 
 
 const About = () => {
@@ -130,7 +131,7 @@ const About = () => {
                 className="relative overflow-hidden rounded-xl shadow-xl mb-8 aspect-square"
               >
                 <img 
-                  src="https://drive.google.com/file/d/1TREq7RP2CS0nY5fskY7QEMBOSjJQlK4N/view?usp=sharing"
+                  src={MyPic}
                   alt={aboutMe.name}
                   className="w-full h-full object-fill"
                 />
