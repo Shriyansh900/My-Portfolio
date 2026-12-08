@@ -86,7 +86,7 @@ const Hero = () => {
               </a>
               <a
                 target="_blank"
-                href="https://drive.google.com/file/d/12RibNpw8G2OCFVvv8p9La2pDxVk6V9yy/view?usp=sharing"
+                href="https://drive.google.com/file/d/1kqxHfblU_Xou_ygwF9dDITFmYi7ytwCc/view?usp=sharing"
                 className="btn btn-outline items-center flex align-middle justify-center space-x-1 px-10"
               >
                 <p>Resume</p>
