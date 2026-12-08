@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { useInView } from 'react-intersection-observer'
 import { FiMapPin, FiMail, FiUser, FiCalendar, FiLinkedin } from 'react-icons/fi'
 import { aboutMe, education, timeline } from '../data'
-import MyPic from "../assets/Shriyansh_Ozarkar.jpg"
+
 
 const About = () => {
   const [ref, inView] = useInView({
@@ -130,7 +130,7 @@ const About = () => {
                 className="relative overflow-hidden rounded-xl shadow-xl mb-8 aspect-square"
               >
                 <img 
-                  src={MyPic} 
+                  src="https://drive.google.com/file/d/1TREq7RP2CS0nY5fskY7QEMBOSjJQlK4N/view?usp=sharing"
                   alt={aboutMe.name}
                   className="w-full h-full object-fill"
                 />
